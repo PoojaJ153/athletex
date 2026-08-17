@@ -1,0 +1,30 @@
+{
+  "name": "athletex-platform",
+  "version": "1.0.0",
+  "description": "AthleteX — Full-Stack Sports Networking & Talent Discovery Platform",
+  "main": "server/server.js",
+  "scripts": {
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently --kill-others \"npm run server\" \"npm run client\"",
+    "start": "npm run dev",
+    "build": "cd client && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "sports",
+    "football",
+    "soccer",
+    "networking",
+    "full-stack",
+    "react",
+    "express",
+    "mongodb",
+    "socketio"
+  ],
+  "author": "AthleteX Team",
+  "license": "MIT"
+}
